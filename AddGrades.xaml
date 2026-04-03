@@ -1,0 +1,33 @@
+﻿<Window x:Class="DataBindingZadanie.AddGrades"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:DataBindingZadanie"
+        mc:Ignorable="d"
+        Title="Dodaj ocenę" Height="300" Width="700" MinHeight="300" MinWidth="700">
+    <Grid x:Name="grid">
+        <Grid.RowDefinitions>
+            <RowDefinition/>
+            <RowDefinition/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Label Grid.ColumnSpan="3" VerticalAlignment="Center" HorizontalAlignment="Right" FontSize="32" Content="{Binding Imie}"></Label>
+        <Label Grid.Column="3" Grid.ColumnSpan="3" VerticalAlignment="Center" HorizontalAlignment="Left" FontSize="32" Content="{Binding Nazwisko}"></Label>
+        <Label Grid.Row="1" VerticalAlignment="Center" HorizontalAlignment="Center" FontSize="14">Dodaj ocenę:</Label>
+        <Button x:Name="b1" Grid.Row="1" Grid.Column="1" Margin="20" FontSize="24" Click="bGrade_Click">1</Button>
+        <Button x:Name="b2" Grid.Row="1" Grid.Column="2" Margin="20" FontSize="24" Click="bGrade_Click">2</Button>
+        <Button x:Name="b3" Grid.Row="1" Grid.Column="3" Margin="20" FontSize="24" Click="bGrade_Click">3</Button>
+        <Button x:Name="b4" Grid.Row="1" Grid.Column="4" Margin="20" FontSize="24" Click="bGrade_Click">4</Button>
+        <Button x:Name="b5" Grid.Row="1" Grid.Column="5" Margin="20" FontSize="24" Click="bGrade_Click">5</Button>
+        <Button x:Name="b6" Grid.Row="1" Grid.Column="6" Margin="20" FontSize="24" Click="bGrade_Click">6</Button>
+    </Grid>
+</Window>

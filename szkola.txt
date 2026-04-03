@@ -1,0 +1,5 @@
+3H,Daniel,Filipowicz,11111111111,okokokok,999999999,okok@ok.pl,6/5/4/4/5/4/;
+2C,Jan,Kowalski,12345678910,qwertyujhfg,997,dsgahlkjghdfjk@fjkds.pl,6/6/6/5/2/4/6/2/1/3/;
+4A,K,K,98234743978,Szkolna 17,123456789,kk@d.pl,2/1/1/1/;
+2C,Tomasz,Okok,90785641221,Białystok,987656789,dgshjk@l.com,1/1/1/6/6/6/3/;
+2C,Adam,Rower,23456787654,sakjhfd,192838475,lkajshfd@gmail.com,4/4/4/5/;

@@ -1,0 +1,43 @@
+C:\Users\egzamin\Desktop\DataBindingZadanie\obj\Debug\DataBindingZadanie.csproj.AssemblyReference.cache
+C:\Users\egzamin\Desktop\DataBindingZadanie\obj\Debug\DataBindingZadanie.csproj.SuggestedBindingRedirects.cache
+C:\Users\egzamin\Desktop\DataBindingZadanie\obj\Debug\Add.g.cs
+C:\Users\egzamin\Desktop\DataBindingZadanie\obj\Debug\MainWindow.g.cs
+C:\Users\egzamin\Desktop\DataBindingZadanie\obj\Debug\App.g.cs
+C:\Users\egzamin\Desktop\DataBindingZadanie\obj\Debug\DataBindingZadanie_MarkupCompile.cache
+C:\Users\egzamin\Desktop\DataBindingZadanie\obj\Debug\DataBindingZadanie_MarkupCompile.lref
+C:\Users\egzamin\Desktop\DataBindingZadanie\bin\Debug\DataBindingZadanie.exe.config
+C:\Users\egzamin\Desktop\DataBindingZadanie\bin\Debug\DataBindingZadanie.exe
+C:\Users\egzamin\Desktop\DataBindingZadanie\bin\Debug\DataBindingZadanie.pdb
+C:\Users\egzamin\Desktop\DataBindingZadanie\obj\Debug\Add.baml
+C:\Users\egzamin\Desktop\DataBindingZadanie\obj\Debug\MainWindow.baml
+C:\Users\egzamin\Desktop\DataBindingZadanie\obj\Debug\DataBindingZadanie.g.resources
+C:\Users\egzamin\Desktop\DataBindingZadanie\obj\Debug\DataBindingZadanie.Properties.Resources.resources
+C:\Users\egzamin\Desktop\DataBindingZadanie\obj\Debug\DataBindingZadanie.csproj.GenerateResource.cache
+C:\Users\egzamin\Desktop\DataBindingZadanie\obj\Debug\DataBindingZadanie.csproj.CoreCompileInputs.cache
+C:\Users\egzamin\Desktop\DataBindingZadanie\obj\Debug\DataBindingZadanie.exe
+C:\Users\egzamin\Desktop\DataBindingZadanie\obj\Debug\DataBindingZadanie.pdb
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\bin\Debug\DataBindingZadanie.exe.config
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\bin\Debug\DataBindingZadanie.exe
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\bin\Debug\DataBindingZadanie.pdb
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\DataBindingZadanie.csproj.AssemblyReference.cache
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\DataBindingZadanie.csproj.SuggestedBindingRedirects.cache
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\Add.g.cs
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\MainWindow.g.cs
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\App.g.cs
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\DataBindingZadanie_MarkupCompile.cache
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\DataBindingZadanie_MarkupCompile.lref
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\Add.baml
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\MainWindow.baml
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\DataBindingZadanie.g.resources
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\DataBindingZadanie.Properties.Resources.resources
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\DataBindingZadanie.csproj.GenerateResource.cache
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\DataBindingZadanie.csproj.CoreCompileInputs.cache
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\DataBindingZadanie.exe
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\DataBindingZadanie.pdb
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\ShowGrades.g.cs
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\ShowGrades.baml
+C:\Users\egzamin\Desktop\DataBindingZadanie\obj\Debug\ShowGrades.g.cs
+C:\Users\egzamin\Desktop\DataBindingZadanie\obj\Debug\ShowGrades.baml
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\App.baml
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\AddGrades.g.cs
+C:\Users\ja\Desktop\Daniel\Szkola\Klasa 3\Desktopowe\DataBindingZadanie\obj\Debug\AddGrades.baml
